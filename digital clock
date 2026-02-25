@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    text-align:center;
+    font-family:Arial;
+    margin-top:100px;
+}
+#clock{
+    font-size:50px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Digital Clock</h1>
+<div id="clock"></div>
+
+<script>
+function updateClock(){
+    const now = new Date();
+    document.getElementById("clock").innerHTML =
+        now.toLocaleTimeString();
+}
+setInterval(updateClock,1000);
+</script>
+
+</body>
+</html>
