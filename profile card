@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile Card</title>
+</head>
+
+<body>
+
+<h2>Student Profile</h2>
+
+<img src="https://via.placeholder.com/150" alt="Profile Photo">
+
+<h3>Anshu Shah</h3>
+<p>Computer Science Student</p>
+
+<ul>
+    <li>Python</li>
+    <li>JavaScript</li>
+    <li>HTML & CSS</li>
+</ul>
+
+</body>
+</html>
