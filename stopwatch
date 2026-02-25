@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<body style="text-align:center">
+
+<h1 id="time">0</h1>
+
+<button onclick="start()">Start</button>
+<button onclick="stop()">Stop</button>
+<button onclick="reset()">Reset</button>
+
+<script>
+let seconds = 0;
+let timer;
+
+function start(){
+    timer = setInterval(()=>{
+        seconds++;
+        time.innerText = seconds;
+    },1000);
+}
+
+function stop(){
+    clearInterval(timer);
+}
+
+function reset(){
+    seconds = 0;
+    time.innerText = 0;
+}
+</script>
+
+</body>
+</html>
