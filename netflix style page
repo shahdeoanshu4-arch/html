@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Movie Hub</title>
+<style>
+body{
+    background:black;
+    color:white;
+    font-family:Arial;
+}
+.header{
+    padding:20px;
+    font-size:24px;
+    color:red;
+}
+.movie{
+    display:inline-block;
+    margin:15px;
+}
+.movie img{
+    width:180px;
+    border-radius:6px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">MovieHub</div>
+
+<div class="movie">
+<img src="https://via.placeholder.com/180x250">
+<p>Movie 1</p>
+</div>
+
+<div class="movie">
+<img src="https://via.placeholder.com/180x250">
+<p>Movie 2</p>
+</div>
+
+</body>
+</html>
