@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Campus Placement Registration</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        .form-box {
+            width: 700px;
+            margin: auto;
+            background: white;
+            padding: 20px 30px;
+            border-radius: 6px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        .checkbox-group input {
+            width: auto;
+        }
+
+        .buttons {
+            text-align: right;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-box">
+    <h2>Campus Placement Registration</h2>
+    <p style="text-align:center">Fill in the details below</p>
+
+    <form>
+
+        <h3>Personal Details</h3>
+
+        <label>Full Name *</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>University Roll No. *</label>
+        <input type="text" placeholder="21CSE1234" required>
+
+        <label>Email *</label>
+        <input type="email" placeholder="name@example.com" required>
+
+        <label>Mobile Number *</label>
+        <input type="text" placeholder="9876543210" required>
+
+        <label>Date of Birth *</label>
+        <input type="date" required>
+
+        <label>Gender *</label>
+        <select required>
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <label>Address *</label>
+        <textarea rows="3" placeholder="Enter complete address"></textarea>
+
+        <h3>Academic Details</h3>
+
+        <label>Program *</label>
+        <select required>
+            <option value="">Select</option>
+            <option>B.Tech</option>
+            <option>M.Tech</option>
+            <option>MCA</option>
+        </select>
+
+        <label>Branch / Department *</label>
+        <input type="text" placeholder="CSE">
+
+        <label>Passing Year *</label>
+        <input type="number" placeholder="2026">
+
+        <label>CGPA *</label>
+        <input type="text" placeholder="8.25">
+
+        <h3>Skills & Preferences</h3>
+
+        <label>Areas of Interest *</label>
+        <div class="checkbox-group">
+            <input type="checkbox"> Software Development<br>
+            <input type="checkbox"> Data Science<br>
+            <input type="checkbox"> AI / ML<br>
+            <input type="checkbox"> Cyber Security<br>
+        </div>
+
+        <label>Preferred Job Location</label>
+        <input type="text" placeholder="Bengaluru / Hyderabad / Any">
+
+        <label>Upload Resume (PDF) *</label>
+        <input type="file">
+
+        <div class="buttons">
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit Registration">
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>
